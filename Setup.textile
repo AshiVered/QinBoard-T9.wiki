@@ -1,0 +1,5 @@
+1. download&install the APK file.
+2. after this, open "QinBoard T9 settings" from homescreen.
+3. choose languages, and select default mode (dictionary, text ,numbder).
+4. if you select "dictionary", you need to choose "Load dictionary" to use.
+5. now, you can to start typing! (but, some functions are aviable only after reboot.).
