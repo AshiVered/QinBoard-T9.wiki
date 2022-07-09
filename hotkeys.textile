@@ -1,0 +1,6 @@
+1. pound (#) key:
+short click - change lang
+long click - new line
+2. star (*) key:
+short click - switch mode (uppercase and lowercase letters).
+long click - add word to dictionary (aviable only in dictionary mode)
