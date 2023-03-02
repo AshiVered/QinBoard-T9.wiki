@@ -1,6 +1,13 @@
-1. pound (#) key:
-short click - change lang
-long click - new line (not working in Qin1S+).
-2. star (*) key:
-short click - switch mode (uppercase and lowercase letters).
-long click - add symbol or smiley.
+DPAD LEFT:
+Scroll suggestions left
+
+DPAD RIGHT:
+Scroll suggestions right
+
+Star (*):
+Short press: switch mode (uppercase and lowercase letters).
+Long press: add symbol or smiley.
+
+Hash/Pound (#):
+Short press: change lang.
+Long press: new line (not working in Qin1S+).
